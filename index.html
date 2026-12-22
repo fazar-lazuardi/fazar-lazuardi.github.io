@@ -1,51 +1,478 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portofolio Fazar Lazuardi</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portofolio pribadi Fazar Lazuardi - Mahasiswa Teknik Informatika, Administrasi, Data Entry, dan IT.">
+    <title>Fazar Lazuardi | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
-  <header>
-    <img src="foto.jpg" alt="Foto Fazar Lazuardi" class="foto-profil">
-    <h1>Fazar Lazuardi</h1>
-    <p>Mahasiswa Informatika semester 3. Tertarik di bidang pemrograman dan web development.</p>
-  </header>
+    <div class="background-grid"></div>
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
 
-  <section>
-    <h2>Tentang Gue</h2>
-    <p>Halo! Saya Fazar, mahasiswa Teknik Informatika semester 3 di Universitas Pamulang.</p>
-    <p>Saya tertarik di bidang teknologi informasi, khususnya pemrograman dan pengembangan aplikasi.</p>
-  </section>
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="logo">FAZAR<span>.</span></a>
 
-  <section>
-    <h2>Skill</h2>
-    <ul class="skill-list">
-      <li>C++</li>
-      <li>HTML</li>
-      <li>CSS</li>
-    </ul>
-  </section>
+        <nav id="nav-menu">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#journey">Journey</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
 
-  <section>
-    <h2>Project</h2>
-    <h3>Project 1: Sistem Aplikasi Penjualan</h3>
-    <p>Aplikasi berbasis C++ yang dikembangkan menggunakan Dev-C++ untuk membantu pengelolaan operasional kedai roti. Fitur: manajemen produk, pengelolaan stok, transaksi kasir, pencatatan penjualan, dan laporan penjualan. Dilengkapi hak akses Owner dan Kasir.</p>
-  </section>
+        <a href="#contact" class="nav-button">Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
 
-  <section>
-    <h2>Kontak</h2>
-    <p>
-      <a class="tombol" href="https://mail.google.com/mail/?view=cm&to=faarlazuardi093@gmail.com" target="_blank">Email</a>
-      <a class="tombol" href="https://github.com/fazar-lazuardi" target="_blank">GitHub</a>
-    </p>
-  </section>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Buka menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
 
-  <footer>
-    <p>&copy; 2026 Fazar Lazuardi</p>
-  </footer>
+    <main>
+
+        <!-- HERO -->
+        <section class="hero section" id="home">
+            <div class="hero-content reveal">
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    Open to Opportunities
+                </div>
+
+                <p class="hero-intro">HELLO, I'M</p>
+
+                <h1>Fazar<br><span>Lazuardi.</span></h1>
+
+                <h2>Informatics Student <span>|</span> Tech Enthusiast</h2>
+
+                <p class="hero-description">
+                    Saya mahasiswa Teknik Informatika yang memiliki ketertarikan
+                    pada teknologi, pengolahan data, administrasi, dan pengembangan
+                    aplikasi. Senang mempelajari hal baru dan mengembangkan
+                    kemampuan melalui pengalaman serta proyek nyata.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">Explore My Work <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn secondary-btn">Contact Me</a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/fazar-lazuardi" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.instagram.com/fzrrlzzuu/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="mailto:fajarlazuardi093@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal">
+                <div class="profile-card">
+                    <div class="profile-decoration"></div>
+                    <img src="foto-fajar.jpg" alt="Foto Fazar Lazuardi" class="hero-photo">
+                    <div class="photo-caption">
+                        <span>BASED IN INDONESIA</span>
+                        <strong>Creative Mind. Tech Driven.</strong>
+                    </div>
+                </div>
+
+                <div class="floating-card floating-top">
+                    <i class="fa-solid fa-code"></i>
+                    <span>Learning & Building</span>
+                </div>
+
+                <div class="floating-card floating-bottom">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span>Informatics Student</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATS -->
+        <section class="stats section reveal">
+            <div class="stat-item">
+                <h3>3.40</h3>
+                <p>Current GPA</p>
+            </div>
+            <div class="stat-item">
+                <h3>2+</h3>
+                <p>Work Experiences</p>
+            </div>
+            <div class="stat-item">
+                <h3>3+</h3>
+                <p>Personal Projects</p>
+            </div>
+            <div class="stat-item">
+                <h3>2025</h3>
+                <p>Started University</p>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+            <div class="section-heading reveal">
+                <span class="section-label">01 / ABOUT ME</span>
+                <h2>Get to Know <span>Me Better.</span></h2>
+                <p>More than just a student, always exploring new possibilities.</p>
+            </div>
+
+            <div class="about-container">
+                <div class="about-photo reveal">
+                    <img src="foto-fajar.jpg" alt="Fazar Lazuardi">
+                    <div class="photo-tag">INFORMATICS STUDENT</div>
+                </div>
+
+                <div class="about-content reveal">
+                    <h3>Hi, I'm Fazar!</h3>
+                    <p>
+                        Saya adalah mahasiswa S1 Teknik Informatika di Universitas
+                        Pamulang. Saya memiliki pengalaman dalam pengolahan data,
+                        administrasi dokumen, serta produksi foto dan video.
+                    </p>
+                    <p>
+                        Saya juga memiliki ketertarikan dalam dunia pemrograman
+                        dan teknologi informasi. Bagi saya, setiap pengalaman
+                        merupakan kesempatan untuk belajar, berkembang, dan
+                        meningkatkan kemampuan.
+                    </p>
+
+                    <div class="about-details">
+                        <div><span>Nama</span><strong>Fazar Lazuardi</strong></div>
+                        <div><span>Pendidikan</span><strong>S1 Teknik Informatika</strong></div>
+                        <div><span>Universitas</span><strong>Universitas Pamulang</strong></div>
+                        <div><span>Domisili</span><strong>Citayam, Bogor</strong></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- JOURNEY -->
+        <section class="section journey-section" id="journey">
+            <div class="section-heading reveal">
+                <span class="section-label">02 / MY JOURNEY</span>
+                <h2>Experience & <span>Education.</span></h2>
+                <p>Pengalaman dan perjalanan pendidikan saya.</p>
+            </div>
+
+            <div class="timeline">
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-icon"><i class="fa-solid fa-database"></i></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">SEP 2024 — DES 2024</span>
+                        <h3>Operator BPN</h3>
+                        <h4>Badan Pertanahan Nasional · Bogor</h4>
+                        <p>
+                            Melakukan input data surat ukur dan buku tanah
+                            menggunakan aplikasi SITATA, menyiapkan dokumen
+                            validasi, serta menyusun laporan administrasi.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-icon"><i class="fa-solid fa-camera"></i></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">JAN 2023 — MAR 2023</span>
+                        <h3>Freelance Photographer & Videographer</h3>
+                        <h4>Pink Q Studio · Parung</h4>
+                        <p>
+                            Bertugas dalam dokumentasi acara, menyiapkan
+                            peralatan produksi, serta melakukan editing
+                            foto dan video menggunakan Adobe Lightroom
+                            dan Premiere Pro.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2025 — PRESENT</span>
+                        <h3>S1 Teknik Informatika</h3>
+                        <h4>Universitas Pamulang</h4>
+                        <p>
+                            Mempelajari pemrograman, sistem informasi,
+                            jaringan komputer, serta pengembangan aplikasi.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-icon"><i class="fa-solid fa-school"></i></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2021 — 2024</span>
+                        <h3>Multimedia</h3>
+                        <h4>SMK Wira Buana 1 Bogor</h4>
+                        <p>
+                            Mempelajari desain grafis, fotografi,
+                            videografi, dan produksi konten multimedia.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section skills-section" id="skills">
+            <div class="section-heading reveal">
+                <span class="section-label">03 / MY SKILLS</span>
+                <h2>What I <span>Can Do.</span></h2>
+                <p>Beberapa kemampuan yang saya pelajari dan kembangkan.</p>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon"><i class="fa-solid fa-file-lines"></i></div>
+                    <h3>Administration</h3>
+                    <p>Microsoft Office, input data, pengelolaan dokumen, dan laporan.</p>
+                    <div class="skill-tags"><span>Word</span><span>Excel</span><span>PowerPoint</span></div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>Programming</h3>
+                    <p>Dasar pemrograman dan pengembangan aplikasi sederhana.</p>
+                    <div class="skill-tags"><span>C++</span><span>HTML</span><span>CSS</span></div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon"><i class="fa-solid fa-palette"></i></div>
+                    <h3>Creative Design</h3>
+                    <p>Pengolahan visual, desain grafis, dan editing multimedia.</p>
+                    <div class="skill-tags"><span>Photoshop</span><span>Illustrator</span><span>Canva</span></div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon"><i class="fa-solid fa-video"></i></div>
+                    <h3>Video Editing</h3>
+                    <p>Produksi dan penyuntingan konten foto maupun video.</p>
+                    <div class="skill-tags"><span>Premiere Pro</span><span>Lightroom</span><span>CapCut</span></div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon"><i class="fa-solid fa-network-wired"></i></div>
+                    <h3>IT & Networking</h3>
+                    <p>Dasar teknologi informasi dan jaringan komputer.</p>
+                    <div class="skill-tags"><span>Networking</span><span>Packet Tracer</span><span>SITATA</span></div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon"><i class="fa-solid fa-people-group"></i></div>
+                    <h3>Communication</h3>
+                    <p>Komunikasi, kerja sama tim, dan public speaking.</p>
+                    <div class="skill-tags"><span>Teamwork</span><span>Public Speaking</span></div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section projects-section" id="projects">
+            <div class="section-heading reveal">
+                <span class="section-label">04 / MY PROJECTS</span>
+                <h2>Selected <span>Works.</span></h2>
+                <p>Beberapa proyek dan hasil pembelajaran saya.</p>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card reveal">
+                    <div class="project-image project-one">
+                        <i class="fa-solid fa-cash-register"></i>
+                        <span>01 / APPLICATION</span>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">C++ · DEV-C++</span>
+                        <h3>Aplikasi Kasir Kedai Roti</h3>
+                        <p>
+                            Aplikasi berbasis CMD untuk mengelola produk,
+                            stok, transaksi penjualan, dan laporan penjualan.
+                        </p>
+                        <div class="project-footer">
+                            <span>Academic Project</span>
+                            <a href="https://github.com/fazar-lazuardi" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-image project-two">
+                        <i class="fa-solid fa-network-wired"></i>
+                        <span>02 / NETWORKING</span>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">CISCO · PACKET TRACER</span>
+                        <h3>Computer Networking</h3>
+                        <p>
+                            Praktik konfigurasi jaringan komputer,
+                            router, switch, VLAN, dan routing menggunakan
+                            Cisco Packet Tracer.
+                        </p>
+                        <div class="project-footer">
+                            <span>Academic Practice</span>
+                            <a href="https://github.com/fazar-lazuardi" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-image project-three">
+                        <i class="fa-solid fa-laptop-code"></i>
+                        <span>03 / WEB DEVELOPMENT</span>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">HTML · CSS · JAVASCRIPT</span>
+                        <h3>Personal Portfolio Website</h3>
+                        <p>
+                            Website portofolio pribadi sebagai media
+                            untuk memperkenalkan profil, pengalaman,
+                            kemampuan, dan proyek.
+                        </p>
+                        <div class="project-footer">
+                            <span>Personal Project</span>
+                            <a href="https://github.com/fazar-lazuardi" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CURRENTLY LEARNING -->
+        <section class="learning-section section reveal">
+            <div class="learning-content">
+                <span class="section-label">05 / CURRENTLY LEARNING</span>
+                <h2>Always Learning.<br><span>Always Growing.</span></h2>
+                <p>
+                    Saat ini saya terus mengembangkan kemampuan dalam
+                    pemrograman, web development, database, dan jaringan
+                    komputer untuk memperluas pengetahuan di bidang teknologi.
+                </p>
+                <div class="learning-tags">
+                    <span><i class="fa-solid fa-code"></i> C++</span>
+                    <span><i class="fa-brands fa-html5"></i> HTML & CSS</span>
+                    <span><i class="fa-solid fa-database"></i> Database</span>
+                    <span><i class="fa-solid fa-network-wired"></i> Networking</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+            <div class="section-heading reveal">
+                <span class="section-label">06 / GET IN TOUCH</span>
+                <h2>Let's Connect <span>Together.</span></h2>
+                <p>Terbuka untuk kesempatan kerja, kolaborasi, dan pengalaman baru.</p>
+            </div>
+
+            <div class="contact-card reveal">
+                <div>
+                    <span class="section-label">HAVE A PROJECT OR OPPORTUNITY?</span>
+                    <h3>Let's make something<br>great together.</h3>
+                    <p>Jangan ragu untuk menghubungi saya melalui kontak berikut.</p>
+                </div>
+
+                <a href="mailto:fajarlazuardi093@gmail.com" class="btn primary-btn">
+                    Send Me an Email <i class="fa-solid fa-paper-plane"></i>
+                </a>
+            </div>
+
+            <div class="contact-links reveal">
+                <a href="mailto:fajarlazuardi093@gmail.com">
+                    <i class="fa-regular fa-envelope"></i>
+                    <span>fajarlazuardi093@gmail.com</span>
+                </a>
+                <a href="https://github.com/fazar-lazuardi" target="_blank">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+                <a href="https://www.instagram.com/fzrrlzzuu/" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <a href="#home" class="logo">FAZAR<span>.</span></a>
+        <p>Designed & Developed by Fazar Lazuardi</p>
+        <span>© <span id="year"></span> All Rights Reserved.</span>
+    </footer>
+
+    <button class="back-top" id="back-top" aria-label="Kembali ke atas">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script>
+        const menuToggle = document.getElementById("menu-toggle");
+        const navMenu = document.getElementById("nav-menu");
+        const navLinks = document.querySelectorAll("#nav-menu a");
+        const backTop = document.getElementById("back-top");
+
+        menuToggle.addEventListener("click", () => {
+            navMenu.classList.toggle("show");
+            menuToggle.innerHTML = navMenu.classList.contains("show")
+                ? '<i class="fa-solid fa-xmark"></i>'
+                : '<i class="fa-solid fa-bars"></i>';
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener("click", () => {
+                navMenu.classList.remove("show");
+                menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+            });
+        });
+
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                }
+            });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll(".reveal").forEach(element => {
+            observer.observe(element);
+        });
+
+        window.addEventListener("scroll", () => {
+            backTop.classList.toggle("show", window.scrollY > 400);
+
+            const sections = document.querySelectorAll("main section[id]");
+            let current = "home";
+
+            sections.forEach(section => {
+                if (window.scrollY >= section.offsetTop - 180) {
+                    current = section.id;
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.toggle(
+                    "active",
+                    link.getAttribute("href") === "#" + current
+                );
+            });
+        });
+
+        backTop.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
 
 </body>
 </html>
